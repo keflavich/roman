@@ -7,9 +7,14 @@ Method
 - Match in a gnomonic plane: friends-of-friends with link length R_LINK, done in 1' tiles with a margin;
   an object belongs to the tile whose core contains its mean position.
 - Objects with >1 detection from the same visit+filter after dedup are 'confused' (blend or split) and flagged.
-- Astrometry: inverse-variance mean of all detections (all filters), per-detection sigma = sqrt(formal^2 + floor^2),
-  floor fitted per filter so that bright-star repeat scatter has reduced chi2 ~ 1. One 3-sigma clipping pass.
-- Photometry: per filter, inverse-variance mean PSF flux (nJy) after the same clipping, plus scatter; AB mags.
+- Alignment (GCCAT_ALIGN=lsq, v4): one (dRA, dDec) shift per input catalog of an astrometric band, solved by global
+  least squares (objects eliminated by Schur complement), 2 mas prior, two passes with a 5-sigma clip.
+  GCCAT_ALIGN=none: raw pipeline positions (v4raw).
+- Astrometry: inverse-variance mean of the detections in the astrometric bands only (GCCAT_ASTRO, default
+  F129,F158,F184,F213; F146/F087/F106 have colour-dependent errors in romancal 1.2.0), per-detection
+  sigma = sqrt(formal^2 + floor^2), floor fitted per filter so that bright-star repeat scatter has reduced chi2 ~ 1.
+  One 3-sigma clipping pass. Objects with no astrometric-band detection fall back to all bands (pos_from_astro_bands False).
+- Photometry: per filter, inverse-variance mean PSF flux (nJy) of all detections (not clipped), plus scatter; AB mags.
 """
 import os, sys, glob, time, json
 import numpy as np, pandas as pd, pyarrow as pa, pyarrow.parquet as pq
