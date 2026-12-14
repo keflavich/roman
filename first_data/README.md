@@ -98,9 +98,22 @@ Use the catalog position, or the F213 position. Do not use F146, F087, F106 or F
 | `gccat_gaia.py`, `gccat_accept.py`, `gccat_rawgaia.py`, `gccat_regional.py`, `gccat_diag.py` | validation |
 | `gccat_coverage.py` | per-sky-cell and per-pixel coverage |
 | `gccat_neighbours.py` | neighbour / bright-star sidecar (ring artifacts) |
+| `gccat_hipscat.py` | writes the clean v4 stars as a HiPS (progressive) catalog for Aladin Lite |
 | `run_v*.sh` | drivers. v2 and v3 were withdrawn and are kept for the record |
 | `inputs_ABC.txt`, `jwstgc_ABC_footprint.wkt` | inputs and footprint |
 | `*corrections*.csv`, `*coverage*.csv`, `*gaia_check.txt`, `diag/` | per-catalog shifts and validation tables |
+
+## viewer/
+
+`v4_overlay.py` overlays the v4 HiPS catalog on the Roman bulge colour mosaic viewer of
+[skterry/GB_mosaic](https://github.com/skterry/GB_mosaic). Put it next to `rgb_mosaic_nexus.py` and run:
+
+```python
+from v4_overlay import show_mosaic_with_v4
+view = show_mosaic_with_v4(target="266.41684 -29.00781", fov=0.3)
+```
+
+It only works inside the Nexus, because the mosaic tiles are in a non-public bucket.
 
 ## tools/
 
