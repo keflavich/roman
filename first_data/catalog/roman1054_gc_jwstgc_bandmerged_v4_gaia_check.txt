@@ -1,0 +1,33 @@
+catalog roman1054_gc_jwstgc_bandmerged_v4.parquet: 4736641 objects; Roman median epoch 2026.778; Gaia DR3 in footprint 53575
+Gaia used: 5/6-parameter solutions, RUWE<1.4, not duplicated, ipd_frac_multi_peak<=2: 41339; propagated by 10.778 yr
+parallax displacement applied (observer = 1.01 x Earth barycentric): median |shift| 0.58 mas, p90 1.50 mas
+isolated matches within 0.15": 28863; with n_astro>=3 and not confused: 25777
+Roman minus Gaia (all-band mean positions), by G magnitude:
+  G 10-16                      N=    86  dRA  -6.75 +- 0.87 (rob.sig  8.05)   dDec  -4.28 +- 0.67 (rob.sig  6.22) mas   [Gaia err 0.38, Roman err 1.62]
+  G 16-17                      N=   215  dRA  -3.27 +- 0.48 (rob.sig  7.06)   dDec  -1.71 +- 0.36 (rob.sig  5.27) mas   [Gaia err 0.72, Roman err 1.52]
+  G 17-18                      N=  2351  dRA  -1.36 +- 0.10 (rob.sig  4.71)   dDec  -1.70 +- 0.10 (rob.sig  4.75) mas   [Gaia err 1.38, Roman err 1.29]
+  G 18-19                      N=  5909  dRA  -0.53 +- 0.06 (rob.sig  4.29)   dDec  -0.69 +- 0.05 (rob.sig  3.57) mas   [Gaia err 2.29, Roman err 1.11]
+  G 19-20                      N=  9316  dRA  -0.02 +- 0.07 (rob.sig  7.17)   dDec  +0.13 +- 0.05 (rob.sig  4.46) mas   [Gaia err 4.74, Roman err 1.10]
+  G 20-21.5                    N=  7827  dRA  +0.10 +- 0.19 (rob.sig 16.43)   dDec  +0.59 +- 0.11 (rob.sig  9.72) mas   [Gaia err 12.55, Roman err 1.07]
+Distant (Gaia parallax < 0.3 mas, BP-RP > 2.0, G<19; bulge/GC-like population):
+  distant all-band             N=  1073  dRA  -2.16 +- 0.13 (rob.sig  4.37)   dDec  +0.03 +- 0.12 (rob.sig  3.78) mas   [Gaia err 2.40, Roman err 1.11]
+  distant F213 position        N=   989  dRA  -0.82 +- 0.14 (rob.sig  4.51)   dDec  +1.69 +- 0.14 (rob.sig  4.28) mas   [Gaia err 2.40, Roman err 1.11]
+Bright subset G<19, split by Gaia BP-RP tercile:
+  BP-RP < 1.98                 N=  2779  dRA  -1.27 +- 0.08 (rob.sig  4.25)   dDec  -1.35 +- 0.08 (rob.sig  4.07) mas   [Gaia err 1.51, Roman err 1.18]
+  1.98 <= BP-RP < 2.18         N=  2788  dRA  -0.75 +- 0.08 (rob.sig  4.26)   dDec  -0.74 +- 0.07 (rob.sig  3.57) mas   [Gaia err 2.04, Roman err 1.11]
+  BP-RP >= 2.18                N=  2779  dRA  -0.45 +- 0.09 (rob.sig  4.87)   dDec  -0.72 +- 0.08 (rob.sig  4.06) mas   [Gaia err 2.41, Roman err 1.14]
+G<19, per-execution positions (all-band mean + exNN offset; only stars measured in that execution):
+  execution 02                 N=  1865  dRA  -0.73 +- 0.10 (rob.sig  4.24)   dDec  -2.88 +- 0.10 (rob.sig  4.27) mas   [Gaia err 1.87, Roman err 0.93]
+  execution 03                 N=  8446  dRA  -0.64 +- 0.05 (rob.sig  4.32)   dDec  -0.18 +- 0.04 (rob.sig  3.60) mas   [Gaia err 2.01, Roman err 1.12]
+  execution 04                 N=  7644  dRA  -0.84 +- 0.07 (rob.sig  5.93)   dDec  -1.26 +- 0.06 (rob.sig  5.38) mas   [Gaia err 2.07, Roman err 1.11]
+  execution 05                 N=  6469  dRA  -0.99 +- 0.06 (rob.sig  4.56)   dDec  -0.28 +- 0.07 (rob.sig  5.36) mas   [Gaia err 2.04, Roman err 1.11]
+G<19, per-band positions (all-band mean + band offset):
+  f062                         N=  8534  dRA  -1.75 +- 0.04 (rob.sig  4.14)   dDec  -1.57 +- 0.04 (rob.sig  3.68) mas   [Gaia err 2.01, Roman err 1.13]
+  f087                         N=  1849  dRA  -1.04 +- 0.13 (rob.sig  5.57)   dDec  +0.22 +- 0.14 (rob.sig  5.81) mas   [Gaia err 1.87, Roman err 0.93]
+  f106                         N=  8437  dRA  -0.29 +- 0.08 (rob.sig  7.26)   dDec  -0.57 +- 0.08 (rob.sig  7.18) mas   [Gaia err 2.00, Roman err 1.12]
+  f129                         N=  5575  dRA  -1.17 +- 0.08 (rob.sig  6.03)   dDec  -1.66 +- 0.07 (rob.sig  5.33) mas   [Gaia err 2.01, Roman err 1.12]
+  f146                         N=  1829  dRA  -0.45 +- 0.11 (rob.sig  4.54)   dDec  -3.85 +- 0.11 (rob.sig  4.62) mas   [Gaia err 1.89, Roman err 0.93]
+  f158                         N=  5673  dRA  -0.48 +- 0.09 (rob.sig  6.43)   dDec  -0.84 +- 0.08 (rob.sig  5.98) mas   [Gaia err 2.01, Roman err 1.11]
+  f184                         N=  8052  dRA  -0.48 +- 0.05 (rob.sig  4.75)   dDec  +0.16 +- 0.05 (rob.sig  4.41) mas   [Gaia err 2.01, Roman err 1.12]
+  f213                         N=  7889  dRA  +0.16 +- 0.05 (rob.sig  4.57)   dDec  +0.87 +- 0.05 (rob.sig  4.29) mas   [Gaia err 2.00, Roman err 1.12]
+4' boxes with >=20 G<19 stars: 128; box medians RA p10/p50/p90 [-2.39 -0.92  0.57], Dec [-2.14 -0.91  0.41] mas; box-to-box std RA 1.11, Dec 1.04 mas (expected from noise alone ~0.67 mas)
